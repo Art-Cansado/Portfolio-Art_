@@ -5,7 +5,8 @@ Portfólio de projetos desenvolvidos em 2026, com foco em soluções para educa�
 ## Acesso
 
 - Código: https://github.com/Art-Cansado/Portfolio-Art_
-- Deploy: será incluído após a publicação na Vercel.
+- Deploy: https://portfolio-art-five.vercel.app/
+- Protótipo editável no Figma Make: https://www.figma.com/make/CgJoVBuDfFMby5cSFbUEtG
 
 ## Projetos apresentados
 
@@ -51,7 +52,7 @@ npm run preview
 
 ## Publicação
 
-Na Vercel, conecte o repositório, selecione o preset **Vite** e use `npm run build` com a pasta de saída `dist`. O `vercel.json` reescreve as URLs para `index.html`, permitindo abrir rotas internas diretamente. O arquivo `public/_redirects` atende ao mesmo caso na Netlify.
+O build foi publicado na Vercel. O `vercel.json` reescreve as URLs para `index.html`, permitindo abrir rotas internas diretamente. O arquivo `public/_redirects` atende ao mesmo caso na Netlify. A conexão automática entre a conta GitHub e a Vercel ainda não foi habilitada; esta publicação foi feita diretamente a partir dos arquivos do projeto.
 
 ## Capturas de tela
 
