@@ -1,135 +1,69 @@
-# 👋 Olá, eu sou Arthur!
+# Art_ — Portfólio de Arthur Sarges
 
-### Desenvolvedor Full Stack em formação
+Portfólio de projetos desenvolvidos em 2026, com foco em soluções para educação, cidades, dados e logística. A interface foi construída com React, Vite, Tailwind CSS e React Router. A página **GitHub** consome a API pública do GitHub para listar repositórios reais da conta [Art-Cansado](https://github.com/Art-Cansado).
 
-Sou **Arthur Gabriel França Sousa Silva**, tenho **17 anos**, sou estudante de **Engenharia da Computação na CEUMA**, atualmente no **2º período**, e desenvolvedor apaixonado por tecnologia.
+## Acesso
 
-Minha marca pessoal é:
+- Código: https://github.com/Art-Cansado/Portfolio-Art_
+- Deploy: será incluído após a publicação na Vercel.
 
-# **Art_**
+## Projetos apresentados
 
-## Link do prototipo
-https://www.figma.com/make/F6ggmGpbvyK6hmhc5hcpEQ/Interactive-Professional-Portfolio?t=GJifdeRlanNDsU5s-1
+- **Manual de Sobrevivência do Aluno da CEUMA:** guia de orientação e informações institucionais, com pesquisa de campo e validação do protótipo.
+- **Aqualert:** informação local sobre alagamentos, com mapa, relatos e acompanhamento para apoiar decisões.
+- **Adequa:** inventário de dados, fluxo de validação, rastreabilidade e dashboards.
+- **PortOps:** gestão portuária da equipe Evereste, com dashboard e comunicação operacional.
 
----
+As descrições se baseiam nos materiais de apresentação fornecidos. As tecnologias de cada projeto só são identificadas quando constam desses materiais.
 
-## 🚀 Sobre mim
+## Tecnologias e organização
 
-Desde pequeno, sempre fui apaixonado por tecnologia. Com o passar dos anos, essa curiosidade evoluiu para um grande interesse por **programação**, desenvolvimento de sistemas e **Engenharia da Computação**.
+React, Vite, Tailwind CSS v4, React Router, Context API, Fetch API e JavaScript.
 
-Gosto de criar soluções, desenvolver sistemas e entender como a tecnologia pode resolver problemas reais. Porém, meu interesse não está apenas no funcionamento de uma aplicação.
+```text
+src/
+  components/  # Layout, Header, Footer, Button e Card
+  pages/       # Início, Projetos, Detalhes, Sobre, GitHub e Contato
+  services/    # Cliente da API pública do GitHub
+  contexts/    # Estado global do tema
+  hooks/       # Acesso ao tema e estado da API
+  data/        # Conteúdo dos quatro projetos
+```
 
-Sempre que observo uma interface, também penso em como ela poderia ser mais **bonita, organizada, intuitiva e agradável para o usuário**.
+O escopo é apresentar os projetos reais, permitir navegar entre páginas e detalhes, acessar contatos válidos, alternar o tema com preferência persistida e consultar repositórios por uma API pública. O site não depende de uma chave privada de API.
 
-Por isso, decidi desenvolver tanto minhas habilidades de **programação** quanto meus conhecimentos em **design e experiência do usuário (UX/UI)**.
+## Rodar localmente
 
-🎯 **Meu objetivo é me tornar um excelente Desenvolvedor Full Stack e, futuramente, trabalhar como programador em uma grande empresa de tecnologia.**
+Requisitos: Node.js 20.19+ ou 22.12+ e npm.
 
----
+```bash
+npm install
+npm run dev
+```
 
-# 🛠️ Skills & Tecnologias
+Abra o endereço mostrado pelo Vite. Para verificar a versão de produção:
 
-### 🌐 Desenvolvimento Front-end
+```bash
+npm run lint
+npm run build
+npm run preview
+```
 
-* HTML
-* CSS
-* JavaScript
-* React
+## Publicação
 
-### ⚙️ Desenvolvimento Back-end
+Na Vercel, conecte o repositório, selecione o preset **Vite** e use `npm run build` com a pasta de saída `dist`. O `vercel.json` reescreve as URLs para `index.html`, permitindo abrir rotas internas diretamente. O arquivo `public/_redirects` atende ao mesmo caso na Netlify.
 
-* Node.js
-* Python
-* Java
+## Capturas de tela
 
-### 🗄️ Banco de Dados
+As capturas de desktop e celular serão acrescentadas após a verificação do deploy.
 
-* MySQL
-* PostgreSQL
+## Reflexões
 
-### 🔧 Ferramentas & Versionamento
+**Por que separar `pages`, `components` e `services`?** As páginas organizam cada tela e seu fluxo; componentes concentram elementos usados em vários lugares; serviços isolam a comunicação com APIs. Quando o projeto cresce, essa divisão evita repetir código e permite mudar uma parte sem espalhar alterações pelas demais.
 
-* Git
-* GitHub
+**Qual o impacto de documentar e publicar um projeto?** Um site funcional mostra o resultado para qualquer pessoa, enquanto o repositório revela como ele foi construído. O README costuma ser a primeira leitura de quem avalia o projeto porque apresenta o propósito, as escolhas técnicas, as instruções de execução e o acesso ao produto em poucos minutos.
 
-### 🎨 Design & Experiência do Usuário
+## Contato
 
-* Figma
-
-> Algumas dessas tecnologias ainda estão em processo de aprendizado e desenvolvimento. Estou constantemente estudando e aprimorando minhas habilidades.
-
----
-
-# 📂 Projetos
-
-## ⚓ PortFlow
-
-### Sistema de Gestão Portuária
-
-Uma plataforma desenvolvida para auxiliar no gerenciamento de operações portuárias, permitindo maior organização e controle das informações.
-
-**Tecnologias:**
-
-`React` `Node.js` `PostgreSQL`
-
----
-
-## 💰 Finance+
-
-### Sistema de Gestão Financeira
-
-Uma aplicação voltada para o controle financeiro, permitindo acompanhar receitas, despesas e informações importantes de forma organizada.
-
-**Tecnologias:**
-
-`JavaScript` `React` `Node.js` `MySQL`
-
----
-
-## 🌧️ Weather Alert
-
-### Sistema de Alertas de Chuva
-
-Uma aplicação desenvolvida para fornecer informações e alertas relacionados às condições climáticas e possíveis chuvas.
-
-**Tecnologias:**
-
-`JavaScript` `React` `API`
-
----
-
-## ✅ TaskFlow
-
-### Gerenciamento de Tarefas
-
-Uma plataforma para organização e gerenciamento de tarefas, permitindo melhorar a produtividade e acompanhar atividades.
-
-**Tecnologias:**
-
-`React` `Node.js` `PostgreSQL`
-
----
-
-# 📈 Minha Jornada
-
-Atualmente, estou construindo minha experiência através de:
-
-* 📚 Estudos em Engenharia da Computação
-* 💻 Desenvolvimento de projetos pessoais
-* 🌐 Estudos de desenvolvimento Web
-* ⚙️ Aprendizado de tecnologias Full Stack
-* 🎨 Estudos de UI/UX e Design de Interfaces
-* 🔧 Prática com ferramentas e tecnologias utilizadas no mercado
-
-Acredito que a evolução na tecnologia acontece através de **estudo constante, prática e desenvolvimento de projetos reais**.
-
----
-
-<div align="center">
-
-### 💻 `Art_`
-
-**Desenvolvendo ideias, criando soluções e evoluindo todos os dias.**
-
-</div>
- 
+- E-mail: [arthursarges5@gmail.com](mailto:arthursarges5@gmail.com)
+- GitHub: [Art-Cansado](https://github.com/Art-Cansado)

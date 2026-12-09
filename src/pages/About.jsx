@@ -1,0 +1,5 @@
+import Button from '../components/Button.jsx'
+
+export default function About() {
+  return <section className="mx-auto grid max-w-7xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[1fr_1fr] lg:gap-24 lg:px-12"><div><p className="section-kicker">Quem está por trás do Art_</p><h1 className="section-title mt-5">Olá, sou<br /><span className="text-[var(--accent)]">Arthur.</span></h1><div className="mt-8 h-1 w-24 bg-[var(--accent)]" /></div><div className="space-y-6 text-base leading-9 text-[var(--muted)]"><p>Sou Arthur Gabriel França Sousa Silva, estudante de Engenharia da Computação na CEUMA. Gosto de transformar problemas reais em soluções claras e úteis.</p><p>Tenho interesse em desenvolvimento de software, design de interfaces e experiência do usuário. Nos projetos que construo em equipe, procuro entender o contexto antes de desenhar a solução.</p><p>Este portfólio reúne trabalhos realizados em 2026 e registra meu processo de aprendizagem como desenvolvedor.</p><div className="pt-5"><Button to="/projetos">Ver projetos ↗</Button></div></div></section>
+}
