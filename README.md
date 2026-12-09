@@ -6,7 +6,7 @@ Portfólio de projetos desenvolvidos em 2026, com foco em soluções para educa�
 
 - Código: https://github.com/Art-Cansado/Portfolio-Art_
 - Deploy: https://portfolio-art-five.vercel.app/
-- Protótipo editável no Figma Make: https://www.figma.com/make/CgJoVBuDfFMby5cSFbUEtG
+- Projeto editável no Figma Make: https://www.figma.com/make/d1YQbafVpNrlfyDFRtiEtt
 
 ## Projetos apresentados
 
